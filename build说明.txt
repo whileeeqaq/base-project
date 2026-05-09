@@ -1,0 +1,6 @@
+build说明
+1.这是一个用ai+obsidian构建的本地知识库
+2.前置条件，需要有python环境，需要安装obsidian，需要导入一个openai的库，在你的cmd运行: pip install openai
+3.在obsidian里面建好源文件夹INBOX = Path("/知识库/输入源")改这里换成你自己的，输出文件夹NOTES =Path("/知识库/整理后笔记")改这里换成你自己的
+4.目前是用的deepseek，所以你自己需要申请一个deepseek的api，把key复制到代码client里,这是api申请网址： https://platform.deepseek.com/
+5最后运行build.py
